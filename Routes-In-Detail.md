@@ -1,4 +1,4 @@
-Routes in Compojure look something like this:
+Compojure 에서의 라우트는 다음과 같은 모습이다.:
 
 ```clojure
 (GET "/user/:id" [id]
