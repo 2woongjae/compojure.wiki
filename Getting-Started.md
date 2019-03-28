@@ -1,14 +1,15 @@
-The simplest way to get started with Compojure is to use [[Leiningen|http://github.com/technomancy/leiningen]], the standard Clojure build tool. If you haven't already, download and install Leiningen. You'll need Leiningen 2.0.0 or later for these next instructions to work.
+Compojure 를 시작하는 가장 간단한 방법은 표준 Clojure 빌드 툴인 [[Leiningen|http://github.com/technomancy/leiningen]]을 사용하는 것이다. 아직 없다면, Leiningen 을 다운로드하고 설치하라. 다음 설명들이 효과가 있으려면, Leiningen 2.0.0 이상이 필요할 것이다.
 
 Next, create a new project using the "compojure" template:
+그런 다음, "compojure" 템플릿을 사용하여 새 프로젝트를 생성하라.
 
 ```bash
 lein new compojure hello-world
 ```
 
-This will create a basic project skeleton containing a minimal web application.
+이것은 최소한의 웹 애플리케이션을 가지는 기본적인 프로젝트 골격을 만들 것이다.
 
-You can now change into the project directory, and start a development server using Leiningen:
+이제 프로젝트 디렉터리로 변경하고, Leiningen 을 사용하여 개발 서버를 시작할 수 있다.
 
 ```bash
 cd hello-world
