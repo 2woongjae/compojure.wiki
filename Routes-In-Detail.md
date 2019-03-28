@@ -19,17 +19,17 @@ Compojure 에서의 라우트는 다음과 같은 모습이다.:
 
 ### Matching the URI
 
-The first argument to the macro is the URI of the route:
+매크로에 대한 첫 번째 인자는 라우트의 URI이다.:
 
 ```clojure
 "/user/:id"
 ```
 
-This is a string that uses the routing syntax defined by [Clout](https://github.com/weavejester/clout). It has a lot in common with the routing syntax used in Ruby on Rails and Sinatra.
+이것은 [Clout](https://github.com/weavejester/clout) 에서 정의된 라우팅 문법을 사용하는 문자열이다. Ruby on Rails 와 Sinatra 에서 사용되는 라우팅 문법과 많은 공통점이 있다.
 
-It matches against the URI of the request. The `:id` part will match any sub-path up to the next "/" or ".", and puts the results in the "id" parameter.
+이것은 request 의 URI 와 일치한다. ":id" 부분은 바로 앞의 "/" 또는 "." 까지의 하위 경로와 일치하며, 결과를 "id" 매개변수에 넣는다.
 
-If we wanted to be more specific, we could also define a custom regular expression for this parameter:
+좀 더 구체적으로 표현하려면, 이 매개변수에 대한 커스텀 정규 표현식을 정의할 수도 있다.:
 
 ```clojure
 ["/user/:id", :id #"[0-9]+"]
