@@ -5,7 +5,7 @@ Compojure 에서의 라우트는 다음과 같은 모습이다.:
   (str "<h1>Hello user " id "</h1>"))
 ```
 
-라우트는 [Ring handler](https://github.com/ring-clojure/ring/wiki/Concepts#handlers) 함수를 반환한다. 라우트의 문법에도 불구하고, 거기에는 마법 같은 것이 없다. 라우트는 단지 HTTP 요청을 처리하는 함수를 정의하는 간결한 방법을 제공한다.
+라우트는 [Ring handler](https://github.com/ring-clojure/ring/wiki/Concepts#handlers) 함수를 반환한다. 그 문법에도 불구하고, 거기에는 마법 같은 것이 없다. 라우트는 단지 HTTP 요청을 처리하는 함수를 정의하는 간결한 방법을 제공한다.
 
 ### Matching the HTTP method
 
