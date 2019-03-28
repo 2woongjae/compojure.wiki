@@ -12,6 +12,7 @@ lein new compojure hello-world
 
 ```bash
 cd hello-world
+# lein ring server
 lein ring server-headless
 ```
 
