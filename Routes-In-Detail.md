@@ -36,13 +36,12 @@ Compojure 에서의 라우트는 다음과 같은 모습이다.:
 ```
 
 또는 {} 로 둘러싸인 인라인 정규 표현식을 사용할 수 있다. (Compojure 1.3.0 에서 소개):
-Or use inline regular expressions surrounded by braces (introduced in Compojure 1.3.0):
 
 ```clojure
 "/user/:id{[0-9]+}"
 ```
 
-Like the HTTP method, if the URI does not match the defined path, the route function will return nil.
+HTTP method 와 같이, 만약에 URI 가 정의된 경로와 일치하지 않으면, 라우트 함수는 nil 을 리턴한다.
 
 ### Destructuring the request
 
