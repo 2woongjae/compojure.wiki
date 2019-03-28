@@ -1,6 +1,5 @@
 Compojure 를 시작하는 가장 간단한 방법은 표준 Clojure 빌드 툴인 [[Leiningen|http://github.com/technomancy/leiningen]]을 사용하는 것이다. 아직 없다면, Leiningen 을 다운로드하고 설치하라. 다음 설명들이 효과가 있으려면, Leiningen 2.0.0 이상이 필요할 것이다.
 
-Next, create a new project using the "compojure" template:
 그런 다음, "compojure" 템플릿을 사용하여 새 프로젝트를 생성하라.
 
 ```bash
