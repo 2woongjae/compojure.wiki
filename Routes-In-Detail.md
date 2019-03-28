@@ -5,18 +5,17 @@ Compojure 에서의 라우트는 다음과 같은 모습이다.:
   (str "<h1>Hello user " id "</h1>"))
 ```
 
-Routes return [Ring handler](https://github.com/ring-clojure/ring/wiki/Concepts#handlers) functions. Despite their syntax, there’s nothing magical about them. They just provide a concise way of defining functions to handle HTTP requests.
-
+라우트는 [[Ring handler](https://github.com/ring-clojure/ring/wiki/Concepts#handlers)] 함수를 반환한다. 라우트의 문법에도 불구하고, 거기에는 마법 같은 것이 없다. 라우트는 단지 HTTP 요청을 처리하는 함수를 정의하는 간결한 방법을 제공한다.
 
 ### Matching the HTTP method
 
-Let’s unravel the syntax. The first symbol is:
+그 문법을 풀어보자. 첫 번째 심볼은 다음과 같다.:
 
 `GET`
 
-This is one of several route macros Compojure provides. This macro tests the HTTP request method, and if the method is not "GET", the function returns nil.
+이것은 매크로 Compojure 가 제공하는 몇 가지 라우트 매크로 중 하나이다. 이 매크로는 HTTP 요청 방법을 테스트하며, 그 방법이 "GET"가 아니면 함수는 nil 을 반환한다.
 
-Other route macros you can use are `POST`, `PUT`, `DELETE`, `OPTIONS`, `PATCH` and `HEAD`. If you want to match any HTTP method, use the `ANY` macro.
+당신이 사용할 수 있는 다른 매크로에는 `POST`, `PUT`, `DELETE`, `OPTIONS`, `PATCH` 그리고 `HEAD` 가 있다. 어떤 HTTP method 라도 매치할 수 있게 하려면, `ANY` 매크로를 써라.
 
 ### Matching the URI
 
