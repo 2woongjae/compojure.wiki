@@ -15,12 +15,12 @@ cd hello-world
 lein ring server-headless
 ```
 
-The dev server will start up on port 3000. If you make a change to one of the source files, it will automatically reload it for you.
+개발 서버는 포트 3000 에서 시작할 것이다. 소스 파일 중 하나를 변경하면 서버는 자동으로 다시 로드된다.
 
-You can also create a runnable jar file of your web application:
+당신은 또한 웹 애플리케이션의 실행 가능한 jar 파일을 만들 수도 있다.:
 
     lein ring uberjar
 
-copy the resulting standalone jar to wherever you like, and run it in the usual way:
+원하는 위치에 만들어진 standalone jar 파일을 복사하고 일반적인 방식으로 실행하라.:
 
     java -jar path/to/hello-world-0.1.0-standalone.jar
